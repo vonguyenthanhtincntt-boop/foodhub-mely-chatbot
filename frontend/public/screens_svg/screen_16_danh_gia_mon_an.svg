@@ -1,0 +1,174 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><clipPath id="phone_clip_16"><rect x="0" y="0" width="390" height="844" rx="36" /></clipPath></defs>
+<g id="Frame_Screen_16" >
+      <g clip-path="url(#phone_clip_16)">
+        
+    <g id="Screen_16_Danh_Gia_Mon_An">
+      
+    <!-- Device Background -->
+    <rect x="0" y="0" width="390" height="844" rx="36" fill="#F8FAFC" />
+    
+    <!-- Status Bar -->
+    <g id="Status_Bar">
+      <rect x="0" y="0" width="390" height="44" rx="36" fill="transparent" />
+      <text x="32" y="28" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#0F172A">09:41</text>
+      <!-- Dynamic Island / Notch -->
+      <rect x="135" y="10" width="120" height="24" rx="12" fill="#0F172A" />
+      <circle cx="238" cy="22" r="4.5" fill="#1E293B" />
+      <circle cx="152" cy="22" r="3.5" fill="#0284C7" opacity="0.8" />
+      <text x="358" y="28" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#0F172A" text-anchor="end">5G 100%</text>
+    </g>
+    
+      
+      <!-- Top Navigation -->
+      <g id="Review_Header">
+        <circle cx="34" cy="68" r="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="34" y="73" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">←</text>
+        
+        <text x="195" y="73" font-size="15" font-weight="800" fill="#0F172A" text-anchor="middle">Đánh giá đơn hàng #FD88291</text>
+      </g>
+
+      <!-- Incentive Banner (Nhận 200 xu) -->
+      <g id="Incentive_Banner">
+        <rect x="18" y="96" width="354" height="42" rx="10" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1.2" />
+        <text x="32" y="122" font-size="16">🎁</text>
+        <text x="56" y="117" font-size="11.5" font-weight="800" fill="#EA580C">Đánh giá kèm ảnh/video để nhận ngay 200 Xu!</text>
+        <text x="56" y="130" font-size="9.5" fill="#C2410C">Xu được tích trực tiếp vào ví FoodPay của bạn</text>
+      </g>
+
+      <!-- Section 1: Shipper Review Card -->
+      <g id="Review_Shipper_Card">
+        <rect x="18" y="148" width="354" height="142" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <!-- Shipper Info -->
+        <circle cx="48" cy="178" r="18" fill="#EA580C" />
+        <text x="48" y="184" font-size="15" text-anchor="middle">👨🏻‍✈️</text>
+        <text x="76" y="174" font-size="12.5" font-weight="800" fill="#0F172A">Tài xế: Nguyễn Văn Hùng</text>
+        <text x="76" y="188" font-size="10.5" fill="#64748B">Giao hàng đúng giờ • Xe 77-B1 582.93</text>
+        
+        <!-- 5 Star Rating -->
+        <g id="Shipper_Stars">
+          <text x="195" y="222" font-size="28" font-weight="bold" fill="#F59E0B" text-anchor="middle" letter-spacing="6">★★★★★</text>
+          <text x="195" y="240" font-size="11" font-weight="700" fill="#EA580C" text-anchor="middle">Tuyệt vời (5/5 sao)</text>
+        </g>
+        
+        <!-- Quick Feedback Chips -->
+        <rect x="30" y="252" width="94" height="24" rx="12" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1" />
+        <text x="77" y="268" font-size="10" font-weight="700" fill="#EA580C" text-anchor="middle">Giao đúng giờ ✓</text>
+
+        <rect x="130" y="252" width="86" height="24" rx="12" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1" />
+        <text x="173" y="268" font-size="10" font-weight="700" fill="#EA580C" text-anchor="middle">Thân thiện ✓</text>
+
+        <rect x="222" y="252" width="102" height="24" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" />
+        <text x="273" y="268" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Bảo quản cẩn thận</text>
+      </g>
+      
+      <!-- Section 2: Restaurant & Food Review Card -->
+      <g id="Review_Food_Card">
+        <rect x="18" y="300" width="354" height="348" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="32" y="324" font-size="12.5" font-weight="800" fill="#0F172A">🏪 Cơm Tấm Sà Bì Chưởng - Quy Nhơn</text>
+        <line x1="32" y1="334" x2="360" y2="334" stroke="#F1F5F9" stroke-width="1" />
+        
+        <!-- Stars for Restaurant -->
+        <text x="32" y="356" font-size="11" font-weight="700" fill="#475569">Chất lượng món ăn:</text>
+        <text x="160" y="358" font-size="20" fill="#F59E0B" letter-spacing="4">★★★★★</text>
+        
+        <!-- Food Item row -->
+        
+    <g id="Art_ComTam_32_372">
+      <rect x="32" y="372" width="46" height="46" rx="8" fill="#FFF7ED" />
+      <ellipse cx="55.0" cy="395.0" rx="19.32" ry="17.48" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" />
+      <path d="M 42.12,385.8 Q 57.3,380.28 63.28,389.48 Q 60.519999999999996,404.2 46.72,400.52 Z" fill="#C2410C" />
+      <line x1="45.8" y1="386.72" x2="52.7" y2="397.3" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round" />
+      <line x1="51.32" y1="384.88" x2="58.68" y2="395.92" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round" />
+      <ellipse cx="63.28" cy="400.52" rx="9.200000000000001" ry="8.28" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5" />
+      <circle cx="62.36" cy="399.6" r="2.76" fill="#22C55E" />
+      <rect x="44.88" y="399.6" width="11.04" height="8.28" rx="4" fill="#FBBF24" />
+      <rect x="45.8" y="400.52" width="9.200000000000001" height="3.68" rx="2" fill="#F59E0B" />
+      <circle cx="41.2" cy="394.08" r="3.22" fill="#EF4444" />
+      <circle cx="42.12" cy="388.56" r="2.76" fill="#4ADE80" />
+    </g>
+    
+        <text x="88" y="390" font-size="12" font-weight="800" fill="#0F172A">Cơm sườn bì chả đặc biệt</text>
+        <text x="88" y="406" font-size="10.5" fill="#64748B">Bạn thấy món ăn thế nào?</text>
+        
+        <!-- Thumbs Up / Down -->
+        <rect x="238" y="380" width="58" height="28" rx="6" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1" />
+        <text x="267" y="398" font-size="11" font-weight="700" fill="#15803D" text-anchor="middle">👍 Ngon</text>
+        <rect x="302" y="380" width="58" height="28" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" />
+        <text x="331" y="398" font-size="11" font-weight="600" fill="#64748B" text-anchor="middle">👎 Tệ</text>
+
+        <!-- Textarea Feedback Box -->
+        <rect x="32" y="426" width="326" height="88" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+        <text x="44" y="446" font-size="11" fill="#0F172A">Cơm dẻo thơm, miếng sườn ướp đậm đà nướng không</text>
+        <text x="44" y="462" font-size="11" fill="#0F172A">bị khô, giao tới nơi vẫn còn bốc khói nóng hổi!</text>
+        <text x="44" y="478" font-size="11" fill="#0F172A">Rất hài lòng, sẽ ủng hộ quán dài dài ⭐⭐⭐⭐⭐</text>
+        <text x="348" y="504" font-size="9" fill="#94A3B8" text-anchor="end">142/500 ký tự</text>
+        
+        <!-- Media Upload Thumbnails -->
+        <text x="32" y="534" font-size="11" font-weight="700" fill="#475569">Hình ảnh &amp; Video thực tế:</text>
+        
+        <!-- Uploaded Photo 1 -->
+        
+    <g id="Art_ComTam_32_544">
+      <rect x="32" y="544" width="62" height="62" rx="8" fill="#FFF7ED" />
+      <ellipse cx="63.0" cy="575.0" rx="26.04" ry="23.56" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" />
+      <path d="M 45.64,562.6 Q 66.1,555.16 74.16,567.56 Q 70.44,587.4 51.84,582.44 Z" fill="#C2410C" />
+      <line x1="50.599999999999994" y1="563.84" x2="59.900000000000006" y2="578.1" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round" />
+      <line x1="58.04" y1="561.36" x2="67.96000000000001" y2="576.24" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round" />
+      <ellipse cx="74.16" cy="582.44" rx="12.4" ry="11.16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5" />
+      <circle cx="72.92" cy="581.2" r="3.7199999999999998" fill="#22C55E" />
+      <rect x="49.36" y="581.2" width="14.879999999999999" height="11.16" rx="4" fill="#FBBF24" />
+      <rect x="50.599999999999994" y="582.44" width="12.4" height="4.96" rx="2" fill="#F59E0B" />
+      <circle cx="44.4" cy="573.76" r="4.340000000000001" fill="#EF4444" />
+      <circle cx="45.64" cy="566.32" r="3.7199999999999998" fill="#4ADE80" />
+    </g>
+    
+        <circle cx="88" cy="548" r="7" fill="#0F172A" />
+        <text x="88" y="551" font-size="9" font-weight="bold" fill="#FFFFFF" text-anchor="middle">✕</text>
+        
+        <!-- Upload Box 2: Add Photo -->
+        <rect x="104" y="544" width="62" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 3" />
+        <text x="135" y="572" font-size="16" text-anchor="middle">📷</text>
+        <text x="135" y="594" font-size="8.5" font-weight="600" fill="#64748B" text-anchor="middle">Thêm ảnh</text>
+
+        <!-- Upload Box 3: Add Video -->
+        <rect x="176" y="544" width="62" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 3" />
+        <text x="207" y="572" font-size="16" text-anchor="middle">🎥</text>
+        <text x="207" y="594" font-size="8.5" font-weight="600" fill="#64748B" text-anchor="middle">Thêm video</text>
+        
+        <!-- Anonymity Checkbox -->
+        <rect x="32" y="618" width="14" height="14" rx="3" fill="#FF5722" />
+        <text x="39" y="629" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">✓</text>
+        <text x="54" y="630" font-size="10.5" fill="#475569">Hiển thị đánh giá ẩn danh (Bảo vệ thông tin cá nhân)</text>
+      </g>
+      
+      <!-- Tip Driver Option -->
+      <g id="Tip_Driver_Bar">
+        <rect x="18" y="658" width="354" height="42" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" />
+        <text x="32" y="683" font-size="11" font-weight="700" fill="#334155">Tặng thêm tiền tip cho bác tài?</text>
+        <rect x="200" y="666" width="48" height="26" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+        <text x="224" y="683" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">+10k</text>
+        <rect x="254" y="666" width="48" height="26" rx="6" fill="#FFF7ED" stroke="#FF5722" />
+        <text x="278" y="683" font-size="10" font-weight="700" fill="#EA580C" text-anchor="middle">+20k ✓</text>
+        <rect x="308" y="666" width="54" height="26" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+        <text x="335" y="683" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Khác</text>
+      </g>
+
+      <!-- Sticky Submit Button -->
+      <g id="Submit_Review_CTA">
+        <rect x="18" y="744" width="354" height="50" rx="14" fill="url(#primary_grad)" filter="url(#btn_shadow)" />
+        <text x="195" y="775" font-size="14.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">Gửi Đánh Giá &amp; Nhận 200 Xu Ngay</text>
+      </g>
+
+      
+    <!-- Outer Phone Curved Border (Always on top of all layers) -->
+    <rect x="0" y="0" width="390" height="844" rx="36" fill="none" stroke="#0F172A" stroke-width="2.5" />
+    <!-- iPhone Home Indicator Pill -->
+    <rect x="135" y="832" width="120" height="4" rx="2" fill="#0F172A" />
+    
+    </g>
+    
+      </g>
+      <rect x="0" y="0" width="390" height="844" rx="36" fill="none" stroke="#0F172A" stroke-width="2.5" />
+    </g>
+</svg>

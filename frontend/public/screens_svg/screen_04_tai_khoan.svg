@@ -1,0 +1,162 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><clipPath id="phone_clip_4"><rect x="0" y="0" width="390" height="844" rx="36" /></clipPath></defs>
+<g id="Frame_Screen_4" >
+      <g clip-path="url(#phone_clip_4)">
+        
+    <g id="Screen_04_Tai_Khoan">
+      
+    <!-- Device Background -->
+    <rect x="0" y="0" width="390" height="844" rx="36" fill="#F8FAFC" />
+    
+    <!-- Status Bar -->
+    <g id="Status_Bar">
+      <rect x="0" y="0" width="390" height="44" rx="36" fill="transparent" />
+      <text x="32" y="28" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#0F172A">09:41</text>
+      <!-- Dynamic Island / Notch -->
+      <rect x="135" y="10" width="120" height="24" rx="12" fill="#0F172A" />
+      <circle cx="238" cy="22" r="4.5" fill="#1E293B" />
+      <circle cx="152" cy="22" r="3.5" fill="#0284C7" opacity="0.8" />
+      <text x="358" y="28" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#0F172A" text-anchor="end">5G 100%</text>
+    </g>
+    
+      
+      <g id="Profile_Header">
+        <rect x="20" y="58" width="350" height="96" rx="16" fill="url(#hero_banner_grad)" />
+        <circle cx="68" cy="106" r="28" fill="#FFFFFF" />
+        <circle cx="68" cy="106" r="26" fill="#FFF7ED" />
+        <text x="68" y="114" font-size="24" text-anchor="middle">🧑‍💻</text>
+        
+        <text x="112" y="94" font-size="16" font-weight="800" fill="#FFFFFF">Võ Nguyễn Thành Tín</text>
+        <rect x="112" y="104" width="130" height="20" rx="10" fill="#FEF08A" />
+        <text x="177" y="118" font-size="10" font-weight="800" fill="#854D0E" text-anchor="middle">⭐ Thành viên Vàng</text>
+        <text x="112" y="140" font-size="11" fill="#FED7AA">📱 0912 345 678</text>
+        
+        <circle cx="340" cy="106" r="16" fill="#FFFFFF" opacity="0.2" />
+        <text x="340" y="111" font-size="13" text-anchor="middle" fill="#FFFFFF">✏️</text>
+      </g>
+      
+      <g id="Wallet_Card">
+        <rect x="20" y="166" width="350" height="74" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="36" y="192" font-size="11" fill="#64748B">Ví FoodPay</text>
+        <text x="36" y="214" font-size="16" font-weight="800" fill="#0F172A">250.000đ</text>
+        <rect x="112" y="196" width="56" height="22" rx="11" fill="#FFF7ED" />
+        <text x="140" y="211" font-size="10" font-weight="700" fill="#EA580C" text-anchor="middle">+ Nạp</text>
+
+        <line x1="185" y1="180" x2="185" y2="226" stroke="#F1F5F9" stroke-width="1.5" />
+
+        <text x="205" y="192" font-size="11" fill="#64748B">Điểm thưởng</text>
+        <text x="205" y="214" font-size="16" font-weight="800" fill="#F59E0B">1.250 pts</text>
+        <rect x="290" y="196" width="62" height="22" rx="11" fill="#FEF3C7" />
+        <text x="321" y="211" font-size="10" font-weight="700" fill="#B45309" text-anchor="middle">Đổi quà</text>
+      </g>
+      
+      <g id="Order_Shortcuts">
+        <text x="20" y="264" font-size="12" font-weight="800" fill="#0F172A">ĐƠN HÀNG CỦA TÔI</text>
+        <text x="370" y="264" font-size="11" font-weight="700" fill="#EA580C" text-anchor="end">Lịch sử ›</text>
+        
+        <rect x="20" y="274" width="78" height="60" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+        <text x="59" y="300" font-size="16" text-anchor="middle">🕒</text>
+        <text x="59" y="322" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">Chờ xác nhận</text>
+        
+        <rect x="110" y="274" width="78" height="60" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+        <text x="149" y="300" font-size="16" text-anchor="middle">👨‍🍳</text>
+        <text x="149" y="322" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">Đang nấu</text>
+
+        <rect x="200" y="274" width="78" height="60" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+        <text x="239" y="300" font-size="16" text-anchor="middle">🛵</text>
+        <text x="239" y="322" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">Đang giao (1)</text>
+
+        <rect x="290" y="274" width="78" height="60" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+        <text x="329" y="300" font-size="16" text-anchor="middle">⭐</text>
+        <text x="329" y="322" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">Đánh giá</text>
+      </g>
+      
+      <g id="Settings_List">
+        <text x="20" y="358" font-size="12" font-weight="800" fill="#0F172A">CÀI ĐẶT &amp; DỊCH VỤ</text>
+        
+        <rect x="20" y="368" width="350" height="48" rx="10" fill="#FFFFFF" stroke="#F1F5F9" stroke-width="1" />
+        <text x="36" y="398" font-size="13" font-weight="700" fill="#0F172A">👤  Chỉnh sửa hồ sơ cá nhân</text>
+        <text x="350" y="398" font-size="14" fill="#94A3B8" text-anchor="end">›</text>
+
+        <rect x="20" y="422" width="350" height="48" rx="10" fill="#FFFFFF" stroke="#F1F5F9" stroke-width="1" />
+        <text x="36" y="452" font-size="13" font-weight="700" fill="#0F172A">📍  Sổ địa chỉ nhận hàng (3 địa chỉ)</text>
+        <text x="350" y="452" font-size="14" fill="#94A3B8" text-anchor="end">›</text>
+
+        <rect x="20" y="476" width="350" height="48" rx="10" fill="#FFFFFF" stroke="#F1F5F9" stroke-width="1" />
+        <text x="36" y="506" font-size="13" font-weight="700" fill="#0F172A">💳  Phương thức thanh toán (MoMo, Visa)</text>
+        <text x="350" y="506" font-size="14" fill="#94A3B8" text-anchor="end">›</text>
+
+        <rect x="20" y="530" width="350" height="48" rx="10" fill="#FFFFFF" stroke="#F1F5F9" stroke-width="1" />
+        <text x="36" y="560" font-size="13" font-weight="700" fill="#0F172A">❤️  Quán ăn yêu thích (12 quán)</text>
+        <text x="350" y="560" font-size="14" fill="#94A3B8" text-anchor="end">›</text>
+
+        <rect x="20" y="584" width="350" height="48" rx="10" fill="#FFFFFF" stroke="#F1F5F9" stroke-width="1" />
+        <text x="36" y="614" font-size="13" font-weight="700" fill="#0F172A">🎧  Trung tâm trợ giúp 24/7 (1900 6868)</text>
+        <text x="350" y="614" font-size="14" fill="#94A3B8" text-anchor="end">›</text>
+
+        <rect x="20" y="638" width="350" height="48" rx="10" fill="#FFFFFF" stroke="#F1F5F9" stroke-width="1" />
+        <text x="36" y="668" font-size="13" font-weight="700" fill="#0F172A">⚙️  Cài đặt thông báo &amp; Bảo mật</text>
+        <text x="350" y="668" font-size="14" fill="#94A3B8" text-anchor="end">›</text>
+
+        <rect x="20" y="692" width="350" height="44" rx="10" fill="#FEF2F2" stroke="#FEE2E2" stroke-width="1" />
+        <text x="195" y="720" font-size="13" font-weight="800" fill="#DC2626" text-anchor="middle">🚪 Đăng xuất tài khoản</text>
+      </g>
+      
+      
+    <g id="Bottom_Navigation">
+      <path d="M 0,772 L 390,772 L 390,808 A 36,36 0 0,1 354,844 L 36,844 A 36,36 0 0,1 0,808 Z" fill="#FFFFFF" />
+      <line x1="0" y1="772" x2="390" y2="772" stroke="#E2E8F0" stroke-width="1.5" />
+      
+        <g id="Nav_home">
+          
+            <rect x="32" y="782" width="32" height="24" rx="8" fill="#F8FAFC" />
+            <text x="48" y="798" font-family="Inter, sans-serif" font-size="12" text-anchor="middle" fill="#64748B">🏠</text>
+            
+            <text x="48" y="820" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Trang chủ</text>
+            
+        </g>
+        
+        <g id="Nav_cart">
+          
+            <rect x="130" y="782" width="32" height="24" rx="8" fill="#F8FAFC" />
+            <text x="146" y="798" font-family="Inter, sans-serif" font-size="12" text-anchor="middle" fill="#64748B">🛒</text>
+            
+                <circle cx="158" cy="782" r="6.5" fill="#DC2626" />
+                <text x="158" y="785" font-family="Inter, sans-serif" font-size="9" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+                
+            <text x="146" y="820" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Giỏ hàng</text>
+            
+        </g>
+        
+        <g id="Nav_orders">
+          
+            <rect x="228" y="782" width="32" height="24" rx="8" fill="#F8FAFC" />
+            <text x="244" y="798" font-family="Inter, sans-serif" font-size="12" text-anchor="middle" fill="#64748B">📋</text>
+            
+            <text x="244" y="820" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Đơn hàng</text>
+            
+        </g>
+        
+        <g id="Nav_profile">
+          
+            <rect x="322" y="778" width="40" height="28" rx="14" fill="#FFF7ED" />
+            <rect x="326" y="780" width="32" height="24" rx="12" fill="url(#primary_grad)" />
+            <text x="342" y="796" font-family="Inter, sans-serif" font-size="12" text-anchor="middle" fill="#FFFFFF">👤</text>
+            <text x="342" y="820" font-family="Inter, sans-serif" font-size="10" font-weight="800" fill="#EA580C" text-anchor="middle">Tài khoản</text>
+            
+        </g>
+        
+    </g>
+    
+      
+    <!-- Outer Phone Curved Border (Always on top of all layers) -->
+    <rect x="0" y="0" width="390" height="844" rx="36" fill="none" stroke="#0F172A" stroke-width="2.5" />
+    <!-- iPhone Home Indicator Pill -->
+    <rect x="135" y="832" width="120" height="4" rx="2" fill="#0F172A" />
+    
+    </g>
+    
+      </g>
+      <rect x="0" y="0" width="390" height="844" rx="36" fill="none" stroke="#0F172A" stroke-width="2.5" />
+    </g>
+</svg>

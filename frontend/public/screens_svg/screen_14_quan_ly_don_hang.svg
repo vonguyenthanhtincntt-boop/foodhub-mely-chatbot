@@ -1,0 +1,215 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><clipPath id="phone_clip_14"><rect x="0" y="0" width="390" height="844" rx="36" /></clipPath></defs>
+<g id="Frame_Screen_14" >
+      <g clip-path="url(#phone_clip_14)">
+        
+    <g id="Screen_14_Quan_Ly_Don_Hang">
+      
+    <!-- Device Background -->
+    <rect x="0" y="0" width="390" height="844" rx="36" fill="#F8FAFC" />
+    
+    <!-- Status Bar -->
+    <g id="Status_Bar">
+      <rect x="0" y="0" width="390" height="44" rx="36" fill="transparent" />
+      <text x="32" y="28" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#0F172A">09:41</text>
+      <!-- Dynamic Island / Notch -->
+      <rect x="135" y="10" width="120" height="24" rx="12" fill="#0F172A" />
+      <circle cx="238" cy="22" r="4.5" fill="#1E293B" />
+      <circle cx="152" cy="22" r="3.5" fill="#0284C7" opacity="0.8" />
+      <text x="358" y="28" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#0F172A" text-anchor="end">5G 100%</text>
+    </g>
+    
+      
+      <!-- Header -->
+      <g id="Header_Orders">
+        <text x="20" y="74" font-size="20" font-weight="800" fill="#0F172A">Đơn hàng của tôi</text>
+        <!-- Search and Help Buttons -->
+        <circle cx="316" cy="68" r="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="316" y="72" font-size="13" text-anchor="middle">🔍</text>
+        <circle cx="356" cy="68" r="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="356" y="72" font-size="13" text-anchor="middle">💬</text>
+      </g>
+      
+      <!-- 5 Scrollable Tabs -->
+      <g id="Order_Tabs">
+        <!-- Tab 1: Đang đến (Active) -->
+        <rect x="16" y="96" width="92" height="32" rx="16" fill="#FF5722" />
+        <text x="62" y="116" font-size="11.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">Đang đến (1)</text>
+        
+        <!-- Tab 2: Lịch sử -->
+        <rect x="114" y="96" width="68" height="32" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="148" y="116" font-size="11.5" font-weight="600" fill="#64748B" text-anchor="middle">Lịch sử</text>
+        
+        <!-- Tab 3: Deal đã mua -->
+        <rect x="188" y="96" width="102" height="32" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="239" y="116" font-size="11.5" font-weight="600" fill="#64748B" text-anchor="middle">Deal đã mua (2)</text>
+        
+        <!-- Tab 4: Đánh giá -->
+        <rect x="296" y="96" width="84" height="32" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="338" y="116" font-size="11.5" font-weight="600" fill="#64748B" text-anchor="middle">Đánh giá (1)</text>
+      </g>
+      
+      <!-- Section 1: Active Order Hero Card (Đang đến) -->
+      <g id="Active_Order_Hero">
+        <rect x="16" y="142" width="358" height="268" rx="16" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.5" />
+        
+        <!-- Store & Order ID -->
+        <text x="30" y="166" font-size="13" font-weight="800" fill="#0F172A">🏪 Cơm Tấm Sà Bì Chưởng</text>
+        <text x="360" y="166" font-size="11" font-weight="700" fill="#94A3B8" text-anchor="end">#FD88291</text>
+        <line x1="30" y1="176" x2="360" y2="176" stroke="#F1F5F9" stroke-width="1" />
+
+        <!-- Live Status Pill -->
+        <rect x="30" y="186" width="330" height="34" rx="8" fill="#FFF7ED" stroke="#FFEDD5" stroke-width="1" />
+        <circle cx="48" cy="203" r="5" fill="#EA580C" />
+        <text x="62" y="207" font-size="11.5" font-weight="800" fill="#EA580C">Tài xế đang giao • Dự kiến 12:45 (còn 8 phút)</text>
+        
+        <!-- Timeline Stepper (4 steps) -->
+        <g id="Stepper_4_Steps">
+          <line x1="56" y1="236" x2="330" y2="236" stroke="#E2E8F0" stroke-width="2.5" />
+          <line x1="56" y1="236" x2="240" y2="236" stroke="#FF5722" stroke-width="2.5" />
+          
+          <!-- Step 1: Nhận đơn -->
+          <circle cx="56" cy="236" r="8" fill="#10B981" />
+          <text x="56" y="240" font-size="8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">✓</text>
+          <text x="56" y="254" font-size="9" font-weight="600" fill="#64748B" text-anchor="middle">Đã nhận</text>
+          
+          <!-- Step 2: Chuẩn bị -->
+          <circle cx="148" cy="236" r="8" fill="#10B981" />
+          <text x="148" y="240" font-size="8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">✓</text>
+          <text x="148" y="254" font-size="9" font-weight="600" fill="#64748B" text-anchor="middle">Làm món</text>
+          
+          <!-- Step 3: Đang giao (Active) -->
+          <circle cx="240" cy="236" r="10" fill="#FF5722" stroke="#FFF7ED" stroke-width="2" />
+          <text x="240" y="240" font-size="9" text-anchor="middle">🛵</text>
+          <text x="240" y="255" font-size="9.5" font-weight="800" fill="#EA580C" text-anchor="middle">Đang giao</text>
+          
+          <!-- Step 4: Đến nơi -->
+          <circle cx="330" cy="236" r="8" fill="#E2E8F0" />
+          <text x="330" y="254" font-size="9" font-weight="600" fill="#94A3B8" text-anchor="middle">Đến nơi</text>
+        </g>
+        
+        <line x1="30" y1="268" x2="360" y2="268" stroke="#F1F5F9" stroke-width="1" />
+
+        <!-- Order Items Detail -->
+        
+    <g id="Art_ComTam_30_276">
+      <rect x="30" y="276" width="52" height="52" rx="8" fill="#FFF7ED" />
+      <ellipse cx="56.0" cy="302.0" rx="21.84" ry="19.76" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" />
+      <path d="M 41.44,291.6 Q 58.6,285.36 65.36,295.76 Q 62.24,312.4 46.64,308.24 Z" fill="#C2410C" />
+      <line x1="45.6" y1="292.64" x2="53.400000000000006" y2="304.6" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round" />
+      <line x1="51.84" y1="290.56" x2="60.16" y2="303.04" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round" />
+      <ellipse cx="65.36" cy="308.24" rx="10.4" ry="9.36" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5" />
+      <circle cx="64.32" cy="307.2" r="3.12" fill="#22C55E" />
+      <rect x="44.56" y="307.2" width="12.48" height="9.36" rx="4" fill="#FBBF24" />
+      <rect x="45.6" y="308.24" width="10.4" height="4.16" rx="2" fill="#F59E0B" />
+      <circle cx="40.4" cy="300.96" r="3.6400000000000006" fill="#EF4444" />
+      <circle cx="41.44" cy="294.72" r="3.12" fill="#4ADE80" />
+    </g>
+    
+        <text x="92" y="294" font-size="12" font-weight="800" fill="#0F172A">1x Cơm sườn bì chả, 1x Trà chanh</text>
+        <text x="92" y="310" font-size="11" fill="#64748B">Giao đến: KTX ĐH Quy Nhơn (Phòng 402)</text>
+        <text x="92" y="326" font-size="12" font-weight="800" fill="#EA580C">Tổng: 93.000đ • <tspan font-weight="600" fill="#059669">Đã thanh toán MoMo</tspan></text>
+        
+        <!-- Action Buttons -->
+        <!-- Primary: Live Tracking -->
+        <rect x="30" y="342" width="206" height="42" rx="10" fill="url(#primary_grad)" />
+        <text x="133" y="368" font-size="12.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">📍 Theo dõi vị trí tài xế</text>
+        <!-- Secondary: Call Driver -->
+        <rect x="246" y="342" width="114" height="42" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" />
+        <text x="303" y="368" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">📞 Gọi tài xế</text>
+      </g>
+      
+      <!-- Section 2: Review Pending Banner (Đánh giá) -->
+      <g id="Review_Pending_Card">
+        <rect x="16" y="422" width="358" height="110" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <rect x="30" y="434" width="80" height="16" rx="4" fill="#FEF3C7" />
+        <text x="70" y="445" font-size="9" font-weight="800" fill="#B45309" text-anchor="middle">⭐ NHẬN 200 XU</text>
+        <text x="360" y="445" font-size="10.5" fill="#94A3B8" text-anchor="end">Hôm qua 19:30</text>
+        
+        <text x="30" y="468" font-size="12" font-weight="800" fill="#0F172A">Phở Bò Tái Lăn Hà Nội - 65.000đ</text>
+        <text x="30" y="484" font-size="10.5" fill="#64748B">Hãy đánh giá món ăn để nhận ngay 200 xu thưởng!</text>
+        
+        <!-- Star rating click & CTA -->
+        <text x="30" y="512" font-size="15" fill="#F59E0B">☆☆☆☆☆</text>
+        <rect x="254" y="492" width="106" height="28" rx="8" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1" />
+        <text x="307" y="510" font-size="11" font-weight="700" fill="#EA580C" text-anchor="middle">Đánh giá ngay</text>
+      </g>
+      
+      <!-- Section 3: Completed History Card (Lịch sử) -->
+      <g id="Completed_History_Card">
+        <rect x="16" y="544" width="358" height="126" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="30" y="566" font-size="12.5" font-weight="800" fill="#0F172A">Trà Sữa ToCoToCo - KTX Quy Nhơn</text>
+        <rect x="274" y="555" width="86" height="16" rx="8" fill="#DCFCE7" />
+        <text x="317" y="566" font-size="9" font-weight="800" fill="#15803D" text-anchor="middle">✓ THÀNH CÔNG</text>
+        
+        <text x="30" y="586" font-size="11" fill="#64748B">2x Trà sữa trân châu hoàng gia (Size L) • 64.000đ</text>
+        <text x="30" y="602" font-size="10" fill="#94A3B8">28 Th09, 14:15 • Thanh toán COD</text>
+        
+        <line x1="30" y1="614" x2="360" y2="614" stroke="#F1F5F9" stroke-width="1" />
+        
+        <!-- Reorder Button -->
+        <rect x="254" y="624" width="106" height="32" rx="8" fill="#0F172A" />
+        <text x="307" y="644" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Đặt lại đơn này</text>
+        <rect x="142" y="624" width="102" height="32" rx="8" fill="#F1F5F9" />
+        <text x="193" y="644" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Xem hóa đơn</text>
+      </g>
+
+      <!-- Active Orders Tab on Bottom Nav -->
+      
+    <g id="Bottom_Navigation">
+      <path d="M 0,772 L 390,772 L 390,808 A 36,36 0 0,1 354,844 L 36,844 A 36,36 0 0,1 0,808 Z" fill="#FFFFFF" />
+      <line x1="0" y1="772" x2="390" y2="772" stroke="#E2E8F0" stroke-width="1.5" />
+      
+        <g id="Nav_home">
+          
+            <rect x="32" y="782" width="32" height="24" rx="8" fill="#F8FAFC" />
+            <text x="48" y="798" font-family="Inter, sans-serif" font-size="12" text-anchor="middle" fill="#64748B">🏠</text>
+            
+            <text x="48" y="820" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Trang chủ</text>
+            
+        </g>
+        
+        <g id="Nav_cart">
+          
+            <rect x="130" y="782" width="32" height="24" rx="8" fill="#F8FAFC" />
+            <text x="146" y="798" font-family="Inter, sans-serif" font-size="12" text-anchor="middle" fill="#64748B">🛒</text>
+            
+                <circle cx="158" cy="782" r="6.5" fill="#DC2626" />
+                <text x="158" y="785" font-family="Inter, sans-serif" font-size="9" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+                
+            <text x="146" y="820" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Giỏ hàng</text>
+            
+        </g>
+        
+        <g id="Nav_orders">
+          
+            <rect x="224" y="778" width="40" height="28" rx="14" fill="#FFF7ED" />
+            <rect x="228" y="780" width="32" height="24" rx="12" fill="url(#primary_grad)" />
+            <text x="244" y="796" font-family="Inter, sans-serif" font-size="12" text-anchor="middle" fill="#FFFFFF">📋</text>
+            <text x="244" y="820" font-family="Inter, sans-serif" font-size="10" font-weight="800" fill="#EA580C" text-anchor="middle">Đơn hàng</text>
+            
+        </g>
+        
+        <g id="Nav_profile">
+          
+            <rect x="326" y="782" width="32" height="24" rx="8" fill="#F8FAFC" />
+            <text x="342" y="798" font-family="Inter, sans-serif" font-size="12" text-anchor="middle" fill="#64748B">👤</text>
+            
+            <text x="342" y="820" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Tài khoản</text>
+            
+        </g>
+        
+    </g>
+    
+      
+    <!-- Outer Phone Curved Border (Always on top of all layers) -->
+    <rect x="0" y="0" width="390" height="844" rx="36" fill="none" stroke="#0F172A" stroke-width="2.5" />
+    <!-- iPhone Home Indicator Pill -->
+    <rect x="135" y="832" width="120" height="4" rx="2" fill="#0F172A" />
+    
+    </g>
+    
+      </g>
+      <rect x="0" y="0" width="390" height="844" rx="36" fill="none" stroke="#0F172A" stroke-width="2.5" />
+    </g>
+</svg>

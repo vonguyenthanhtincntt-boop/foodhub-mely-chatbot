@@ -1,0 +1,92 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><clipPath id="phone_clip_3"><rect x="0" y="0" width="390" height="844" rx="36" /></clipPath></defs>
+<g id="Frame_Screen_3" >
+      <g clip-path="url(#phone_clip_3)">
+        
+    <g id="Screen_03_Dang_Nhap">
+      
+    <!-- Device Background -->
+    <rect x="0" y="0" width="390" height="844" rx="36" fill="#F8FAFC" />
+    
+    <!-- Status Bar -->
+    <g id="Status_Bar">
+      <rect x="0" y="0" width="390" height="44" rx="36" fill="transparent" />
+      <text x="32" y="28" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#0F172A">09:41</text>
+      <!-- Dynamic Island / Notch -->
+      <rect x="135" y="10" width="120" height="24" rx="12" fill="#0F172A" />
+      <circle cx="238" cy="22" r="4.5" fill="#1E293B" />
+      <circle cx="152" cy="22" r="3.5" fill="#0284C7" opacity="0.8" />
+      <text x="358" y="28" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#0F172A" text-anchor="end">5G 100%</text>
+    </g>
+    
+      
+      <g id="Top_Nav">
+        <circle cx="38" cy="68" r="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="38" y="73" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">←</text>
+      </g>
+      
+      <g id="Welcome_Header">
+        <rect x="20" y="100" width="350" height="110" rx="18" fill="url(#hero_banner_grad)" />
+        <text x="40" y="142" font-size="20" font-weight="800" fill="#FFFFFF">Chào mừng trở lại! 👋</text>
+        <text x="40" y="164" font-size="12" fill="#FED7AA">Đăng nhập để đặt vạn món ngon với giá ưu đãi</text>
+        <circle cx="330" cy="155" r="32" fill="#FFFFFF" opacity="0.15" />
+        <text x="330" y="166" font-size="32" text-anchor="middle">🍜</text>
+      </g>
+      
+      <g id="Login_Form">
+        <text x="24" y="248" font-size="12" font-weight="700" fill="#334155">Số điện thoại hoặc Email</text>
+        <rect x="20" y="258" width="350" height="48" rx="12" fill="#FFFFFF" stroke="#FF5722" stroke-width="1.5" />
+        <text x="36" y="288" font-size="13" font-weight="600" fill="#0F172A">📱 0912 345 678</text>
+
+        <text x="24" y="328" font-size="12" font-weight="700" fill="#334155">Mật khẩu</text>
+        <rect x="20" y="338" width="350" height="48" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="36" y="368" font-size="13" fill="#64748B">🔒 ••••••••••••</text>
+        <text x="350" y="368" font-size="14" fill="#94A3B8" text-anchor="end">👁️</text>
+
+        <rect x="22" y="402" width="18" height="18" rx="5" fill="#FF5722" />
+        <text x="31" y="415" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">✓</text>
+        <text x="48" y="415" font-size="12" fill="#475569">Ghi nhớ đăng nhập</text>
+        <text x="370" y="415" font-size="12" font-weight="700" fill="#FF5722" text-anchor="end">Quên mật khẩu?</text>
+      </g>
+      
+      <g id="Submit_Button">
+        <rect x="20" y="446" width="350" height="50" rx="14" fill="url(#primary_grad)" />
+        <text x="195" y="477" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">Đăng nhập</text>
+      </g>
+      
+      <g id="Biometric_Login">
+        <rect x="20" y="512" width="350" height="46" rx="12" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.2" />
+        <text x="195" y="540" font-size="13" font-weight="700" fill="#EA580C" text-anchor="middle">👆 Đăng nhập bằng Face ID / Vân tay</text>
+      </g>
+      
+      <g id="Social_Login">
+        <line x1="40" y1="590" x2="140" y2="590" stroke="#E2E8F0" stroke-width="1" />
+        <text x="195" y="594" font-size="11" fill="#94A3B8" text-anchor="middle">hoặc tiếp tục với</text>
+        <line x1="250" y1="590" x2="350" y2="590" stroke="#E2E8F0" stroke-width="1" />
+        
+        <rect x="65" y="612" width="80" height="44" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="105" y="639" font-size="13" font-weight="600" fill="#0F172A" text-anchor="middle">Google</text>
+        
+        <rect x="155" y="612" width="80" height="44" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="195" y="639" font-size="13" font-weight="600" fill="#0F172A" text-anchor="middle">Apple</text>
+
+        <rect x="245" y="612" width="80" height="44" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="285" y="639" font-size="13" font-weight="600" fill="#0F172A" text-anchor="middle">Facebook</text>
+      </g>
+      
+      <g id="Signup_Prompt">
+        <text x="195" y="700" font-size="13" fill="#64748B" text-anchor="middle">Chưa có tài khoản? <tspan fill="#FF5722" font-weight="800">Đăng ký ngay</tspan></text>
+      </g>
+      
+      
+    <!-- Outer Phone Curved Border (Always on top of all layers) -->
+    <rect x="0" y="0" width="390" height="844" rx="36" fill="none" stroke="#0F172A" stroke-width="2.5" />
+    <!-- iPhone Home Indicator Pill -->
+    <rect x="135" y="832" width="120" height="4" rx="2" fill="#0F172A" />
+    
+    </g>
+    
+      </g>
+      <rect x="0" y="0" width="390" height="844" rx="36" fill="none" stroke="#0F172A" stroke-width="2.5" />
+    </g>
+</svg>

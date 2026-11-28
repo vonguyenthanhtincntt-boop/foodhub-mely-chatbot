@@ -1,0 +1,115 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><clipPath id="phone_clip_8"><rect x="0" y="0" width="390" height="844" rx="36" /></clipPath></defs>
+<g id="Frame_Screen_8" >
+      <g clip-path="url(#phone_clip_8)">
+        
+    <g id="Screen_08_Ma_Giam_Gia">
+      
+    <!-- Device Background -->
+    <rect x="0" y="0" width="390" height="844" rx="36" fill="#F8FAFC" />
+    
+    <!-- Status Bar -->
+    <g id="Status_Bar">
+      <rect x="0" y="0" width="390" height="44" rx="36" fill="transparent" />
+      <text x="32" y="28" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#0F172A">09:41</text>
+      <!-- Dynamic Island / Notch -->
+      <rect x="135" y="10" width="120" height="24" rx="12" fill="#0F172A" />
+      <circle cx="238" cy="22" r="4.5" fill="#1E293B" />
+      <circle cx="152" cy="22" r="3.5" fill="#0284C7" opacity="0.8" />
+      <text x="358" y="28" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#0F172A" text-anchor="end">5G 100%</text>
+    </g>
+    
+      
+      <g id="Top_Nav">
+        <circle cx="38" cy="68" r="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="38" y="73" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">←</text>
+        <text x="195" y="72" font-size="16" font-weight="800" fill="#0F172A" text-anchor="middle">Mã giảm giá &amp; Ưu đãi</text>
+      </g>
+      
+      <g id="Input_Voucher">
+        <rect x="20" y="100" width="260" height="44" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+        <text x="36" y="127" font-size="12" fill="#94A3B8">Nhập mã voucher cá nhân...</text>
+        
+        <rect x="290" y="100" width="80" height="44" rx="10" fill="url(#primary_grad)" />
+        <text x="330" y="127" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">Áp dụng</text>
+      </g>
+      
+      <g id="Voucher_Tabs">
+        <rect x="20" y="156" width="70" height="28" rx="14" fill="#FF5722" />
+        <text x="55" y="174" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">Tất cả (8)</text>
+
+        <rect x="98" y="156" width="84" height="28" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+        <text x="140" y="174" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Freeship (3)</text>
+
+        <rect x="190" y="156" width="96" height="28" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+        <text x="238" y="174" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Giảm giá món</text>
+
+        <rect x="294" y="156" width="76" height="28" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+        <text x="332" y="174" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Đối tác (2)</text>
+      </g>
+      
+      <g id="Voucher_Cards">
+        <!-- Voucher 1 -->
+        <g id="Voucher_1">
+          <rect x="20" y="200" width="350" height="104" rx="12" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.5" />
+          <rect x="20" y="200" width="90" height="104" rx="12" fill="#ECFDF5" />
+          <text x="65" y="250" font-size="24" text-anchor="middle">🛵</text>
+          <text x="65" y="270" font-size="10" font-weight="800" fill="#059669" text-anchor="middle">FREESHIP</text>
+          
+          <line x1="110" y1="200" x2="110" y2="304" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="4 4" />
+          
+          <text x="124" y="226" font-size="14" font-weight="800" fill="#0F172A">Miễn phí vận chuyển 15k</text>
+          <text x="124" y="246" font-size="11" fill="#64748B">Áp dụng cho đơn hàng từ 50.000đ</text>
+          <text x="124" y="264" font-size="10" font-weight="600" fill="#DC2626">⏳ HSD: Còn 3 ngày nữa</text>
+          
+          <rect x="285" y="260" width="75" height="28" rx="14" fill="url(#primary_grad)" />
+          <text x="322" y="278" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">Dùng ngay</text>
+        </g>
+        
+        <!-- Voucher 2 -->
+        <g id="Voucher_2">
+          <rect x="20" y="316" width="350" height="104" rx="12" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.5" />
+          <rect x="20" y="316" width="90" height="104" rx="12" fill="#FFF7ED" />
+          <text x="65" y="366" font-size="24" text-anchor="middle">🎟️</text>
+          <text x="65" y="386" font-size="10" font-weight="800" fill="#EA580C" text-anchor="middle">GIẢM 20K</text>
+          
+          <line x1="110" y1="316" x2="110" y2="420" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="4 4" />
+          
+          <text x="124" y="342" font-size="14" font-weight="800" fill="#0F172A">Giảm ngay 20.000đ</text>
+          <text x="124" y="362" font-size="11" fill="#64748B">Áp dụng đơn từ 80.000đ toàn sàn</text>
+          <text x="124" y="380" font-size="10" font-weight="600" fill="#DC2626">⏳ HSD: Hết hạn hôm nay</text>
+          
+          <rect x="285" y="376" width="75" height="28" rx="14" fill="url(#primary_grad)" />
+          <text x="322" y="394" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">Dùng ngay</text>
+        </g>
+
+        <!-- Voucher 3 -->
+        <g id="Voucher_3">
+          <rect x="20" y="432" width="350" height="104" rx="12" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5" />
+          <rect x="20" y="432" width="90" height="104" rx="12" fill="#EFF6FF" />
+          <text x="65" y="482" font-size="24" text-anchor="middle">💳</text>
+          <text x="65" y="502" font-size="10" font-weight="800" fill="#2563EB" text-anchor="middle">MOMO 50%</text>
+          
+          <line x1="110" y1="432" x2="110" y2="536" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="4 4" />
+          
+          <text x="124" y="458" font-size="14" font-weight="800" fill="#0F172A">Giảm 50% thanh toán MoMo</text>
+          <text x="124" y="478" font-size="11" fill="#64748B">Tối đa 40.000đ cho đơn từ 120.000đ</text>
+          <text x="124" y="496" font-size="10" font-weight="600" fill="#16A34A">✓ Đã sẵn sàng trong ví</text>
+          
+          <rect x="285" y="492" width="75" height="28" rx="14" fill="url(#primary_grad)" />
+          <text x="322" y="510" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">Dùng ngay</text>
+        </g>
+      </g>
+      
+      
+    <!-- Outer Phone Curved Border (Always on top of all layers) -->
+    <rect x="0" y="0" width="390" height="844" rx="36" fill="none" stroke="#0F172A" stroke-width="2.5" />
+    <!-- iPhone Home Indicator Pill -->
+    <rect x="135" y="832" width="120" height="4" rx="2" fill="#0F172A" />
+    
+    </g>
+    
+      </g>
+      <rect x="0" y="0" width="390" height="844" rx="36" fill="none" stroke="#0F172A" stroke-width="2.5" />
+    </g>
+</svg>

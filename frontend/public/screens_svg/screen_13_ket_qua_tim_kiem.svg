@@ -1,0 +1,269 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><clipPath id="phone_clip_13"><rect x="0" y="0" width="390" height="844" rx="36" /></clipPath></defs>
+<g id="Frame_Screen_13" >
+      <g clip-path="url(#phone_clip_13)">
+        
+    <g id="Screen_13_Ket_Qua_Tim_Kiem">
+      
+    <!-- Device Background -->
+    <rect x="0" y="0" width="390" height="844" rx="36" fill="#F8FAFC" />
+    
+    <!-- Status Bar -->
+    <g id="Status_Bar">
+      <rect x="0" y="0" width="390" height="44" rx="36" fill="transparent" />
+      <text x="32" y="28" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#0F172A">09:41</text>
+      <!-- Dynamic Island / Notch -->
+      <rect x="135" y="10" width="120" height="24" rx="12" fill="#0F172A" />
+      <circle cx="238" cy="22" r="4.5" fill="#1E293B" />
+      <circle cx="152" cy="22" r="3.5" fill="#0284C7" opacity="0.8" />
+      <text x="358" y="28" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#0F172A" text-anchor="end">5G 100%</text>
+    </g>
+    
+      
+      <!-- Top Search & Header Bar -->
+      <g id="Search_Header">
+        <circle cx="34" cy="72" r="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="34" y="77" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">←</text>
+        
+        <!-- Search Input Box (Active with query "Cơm tấm") -->
+        <rect x="58" y="52" width="270" height="40" rx="20" fill="#F1F5F9" stroke="#FED7AA" stroke-width="1.5" />
+        <text x="74" y="77" font-size="14" fill="#EA580C">🔍</text>
+        <text x="96" y="77" font-size="13" font-weight="700" fill="#0F172A">Cơm tấm</text>
+        <!-- Clear Query Icon -->
+        <circle cx="312" cy="72" r="8" fill="#CBD5E1" />
+        <text x="312" y="75" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">✕</text>
+        
+        <!-- Cart Icon with badge -->
+        <circle cx="356" cy="72" r="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="356" y="76" font-size="13" text-anchor="middle">🛒</text>
+        <circle cx="366" cy="62" r="6" fill="#DC2626" />
+        <text x="366" y="65" font-size="8" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+      </g>
+      
+      <!-- Result Type Tabs -->
+      <g id="Result_Tabs">
+        <!-- Tab 1: Món ăn (Active) -->
+        <rect x="20" y="102" width="105" height="30" rx="15" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.2" />
+        <text x="72" y="121" font-size="12" font-weight="800" fill="#EA580C" text-anchor="middle">Món ăn (24)</text>
+        
+        <!-- Tab 2: Quán ăn -->
+        <rect x="133" y="102" width="105" height="30" rx="15" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="185" y="121" font-size="12" font-weight="600" fill="#64748B" text-anchor="middle">Quán ăn (8)</text>
+        
+        <!-- Tab 3: Khuyến mãi -->
+        <rect x="246" y="102" width="105" height="30" rx="15" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <text x="298" y="121" font-size="12" font-weight="600" fill="#64748B" text-anchor="middle">Ưu đãi (5)</text>
+      </g>
+
+      <!-- Filter Bar -->
+      <g id="Filter_Chips">
+        <rect x="20" y="142" width="62" height="26" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+        <text x="51" y="159" font-size="11" font-weight="700" fill="#334155" text-anchor="middle">⚙️ Lọc</text>
+        
+        <rect x="88" y="142" width="94" height="26" rx="13" fill="#FFF7ED" stroke="#FF5722" stroke-width="1" />
+        <text x="135" y="159" font-size="11" font-weight="700" fill="#EA580C" text-anchor="middle">📍 Gần tôi ✓</text>
+        
+        <rect x="188" y="142" width="90" height="26" rx="13" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+        <text x="233" y="159" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">⭐ 4.5+ sao</text>
+
+        <rect x="284" y="142" width="86" height="26" rx="13" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1" />
+        <text x="327" y="159" font-size="11" font-weight="700" fill="#15803D" text-anchor="middle">⚡ Freeship</text>
+      </g>
+      
+      <!-- Search Summary Label -->
+      <g id="Summary_Label">
+        <text x="22" y="186" font-size="11" font-weight="600" fill="#64748B">Tìm thấy 24 món 'Cơm tấm' tại TP. Quy Nhơn</text>
+      </g>
+      
+      <!-- Result Card 1 (Sà Bì Chưởng) -->
+      <g id="Result_Card_1">
+        <rect x="18" y="196" width="354" height="136" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <!-- Store Info Row -->
+        <text x="30" y="215" font-size="11.5" font-weight="800" fill="#0F172A">Cơm Tấm Sà Bì Chưởng - Quy Nhơn</text>
+        <rect x="274" y="204" width="86" height="16" rx="8" fill="#ECFDF5" />
+        <text x="317" y="215" font-size="9" font-weight="800" fill="#059669" text-anchor="middle">✓ QUÁN UY TÍN</text>
+        
+        <text x="30" y="231" font-size="10" font-weight="600" fill="#F59E0B">★ 4.9</text>
+        <text x="60" y="231" font-size="10" fill="#64748B">(1.2k+)</text>
+        <text x="100" y="231" font-size="10" fill="#64748B">• 1.2 km</text>
+        <text x="146" y="231" font-size="10" fill="#64748B">• 15-20 phút</text>
+        <rect x="206" y="222" width="56" height="14" rx="4" fill="#DCFCE7" />
+        <text x="234" y="232" font-size="8.5" font-weight="800" fill="#15803D" text-anchor="middle">FREESHIP</text>
+        
+        <line x1="30" y1="239" x2="360" y2="239" stroke="#F1F5F9" stroke-width="1" />
+        
+        <!-- Dish Row -->
+        
+    <g id="Art_ComTam_30_246">
+      <rect x="30" y="246" width="74" height="74" rx="10" fill="#FFF7ED" />
+      <ellipse cx="67.0" cy="283.0" rx="31.08" ry="28.12" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" />
+      <path d="M 46.28,268.2 Q 70.7,259.32 80.32,274.12 Q 75.88,297.8 53.68,291.88 Z" fill="#C2410C" />
+      <line x1="52.2" y1="269.68" x2="63.300000000000004" y2="286.7" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round" />
+      <line x1="61.08" y1="266.72" x2="72.91999999999999" y2="284.48" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round" />
+      <ellipse cx="80.32" cy="291.88" rx="14.8" ry="13.32" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5" />
+      <circle cx="78.84" cy="290.4" r="4.4399999999999995" fill="#22C55E" />
+      <rect x="50.72" y="290.4" width="17.759999999999998" height="13.32" rx="4" fill="#FBBF24" />
+      <rect x="52.2" y="291.88" width="14.8" height="5.92" rx="2" fill="#F59E0B" />
+      <circle cx="44.8" cy="281.52" r="5.180000000000001" fill="#EF4444" />
+      <circle cx="46.28" cy="272.64" r="4.4399999999999995" fill="#4ADE80" />
+    </g>
+    
+        <text x="114" y="262" font-size="12.5" font-weight="800" fill="#0F172A">Cơm Sườn Bì Chả Đặc Biệt</text>
+        <text x="114" y="278" font-size="10" fill="#64748B">Sườn nướng mật ong, bì giòn, trứng...</text>
+        <text x="114" y="298" font-size="14" font-weight="800" fill="#EA580C">45.000đ</text>
+        <text x="172" y="298" font-size="11" fill="#94A3B8" text-decoration="line-through">55.000đ</text>
+        <rect x="222" y="287" width="34" height="15" rx="3" fill="#FEE2E2" />
+        <text x="239" y="298" font-size="8.5" font-weight="800" fill="#DC2626" text-anchor="middle">-18%</text>
+        
+        <!-- Quick Add Button -->
+        <rect x="316" y="283" width="44" height="28" rx="8" fill="url(#primary_grad)" />
+        <text x="338" y="301" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">+</text>
+      </g>
+
+      <!-- Result Card 2 (Ba Ghiền) -->
+      <g id="Result_Card_2">
+        <rect x="18" y="342" width="354" height="136" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <!-- Store Info Row -->
+        <text x="30" y="361" font-size="11.5" font-weight="800" fill="#0F172A">Cơm Tấm Ba Ghiền - Nguyễn Huệ</text>
+        <rect x="290" y="350" width="70" height="16" rx="8" fill="#FFF7ED" />
+        <text x="325" y="361" font-size="9" font-weight="800" fill="#EA580C" text-anchor="middle">GIẢM 20K</text>
+        
+        <text x="30" y="377" font-size="10" font-weight="600" fill="#F59E0B">★ 4.7</text>
+        <text x="60" y="377" font-size="10" fill="#64748B">(850)</text>
+        <text x="90" y="377" font-size="10" fill="#64748B">• 2.1 km</text>
+        <text x="134" y="377" font-size="10" fill="#64748B">• 20-25 phút</text>
+        
+        <line x1="30" y1="385" x2="360" y2="385" stroke="#F1F5F9" stroke-width="1" />
+        
+        <!-- Dish Row -->
+        
+    <g id="Art_ComTam_30_392">
+      <rect x="30" y="392" width="74" height="74" rx="10" fill="#FFF7ED" />
+      <ellipse cx="67.0" cy="429.0" rx="31.08" ry="28.12" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" />
+      <path d="M 46.28,414.2 Q 70.7,405.32 80.32,420.12 Q 75.88,443.8 53.68,437.88 Z" fill="#C2410C" />
+      <line x1="52.2" y1="415.68" x2="63.300000000000004" y2="432.7" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round" />
+      <line x1="61.08" y1="412.72" x2="72.91999999999999" y2="430.48" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round" />
+      <ellipse cx="80.32" cy="437.88" rx="14.8" ry="13.32" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5" />
+      <circle cx="78.84" cy="436.4" r="4.4399999999999995" fill="#22C55E" />
+      <rect x="50.72" y="436.4" width="17.759999999999998" height="13.32" rx="4" fill="#FBBF24" />
+      <rect x="52.2" y="437.88" width="14.8" height="5.92" rx="2" fill="#F59E0B" />
+      <circle cx="44.8" cy="427.52" r="5.180000000000001" fill="#EF4444" />
+      <circle cx="46.28" cy="418.64" r="4.4399999999999995" fill="#4ADE80" />
+    </g>
+    
+        <text x="114" y="408" font-size="12.5" font-weight="800" fill="#0F172A">Cơm Tấm Sườn Nướng Mỡ Hành</text>
+        <text x="114" y="424" font-size="10" fill="#64748B">Kèm canh rong biển nóng &amp; tóp mỡ...</text>
+        <text x="114" y="444" font-size="14" font-weight="800" fill="#EA580C">38.000đ</text>
+        <text x="170" y="444" font-size="11" fill="#94A3B8" text-decoration="line-through">45.000đ</text>
+        
+        <!-- Quick Add Button -->
+        <rect x="316" y="429" width="44" height="28" rx="8" fill="url(#primary_grad)" />
+        <text x="338" y="447" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">+</text>
+      </g>
+
+      <!-- Result Card 3 (Bếp Cô Ba) -->
+      <g id="Result_Card_3">
+        <rect x="18" y="488" width="354" height="136" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+        <!-- Store Info Row -->
+        <text x="30" y="507" font-size="11.5" font-weight="800" fill="#0F172A">Bếp Cơm Cô Ba - An Phú Thịnh</text>
+        <rect x="290" y="496" width="70" height="16" rx="8" fill="#ECFDF5" />
+        <text x="325" y="507" font-size="9" font-weight="800" fill="#059669" text-anchor="middle">QUÁN MỚI</text>
+        
+        <text x="30" y="523" font-size="10" font-weight="600" fill="#F59E0B">★ 4.8</text>
+        <text x="60" y="523" font-size="10" fill="#64748B">(420)</text>
+        <text x="90" y="523" font-size="10" fill="#64748B">• 800m</text>
+        <text x="130" y="523" font-size="10" fill="#64748B">• 10-15 phút</text>
+        
+        <line x1="30" y1="531" x2="360" y2="531" stroke="#F1F5F9" stroke-width="1" />
+        
+        <!-- Dish Row -->
+        
+    <g id="Art_ComTam_30_538">
+      <rect x="30" y="538" width="74" height="74" rx="10" fill="#FFF7ED" />
+      <ellipse cx="67.0" cy="575.0" rx="31.08" ry="28.12" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2" />
+      <path d="M 46.28,560.2 Q 70.7,551.32 80.32,566.12 Q 75.88,589.8 53.68,583.88 Z" fill="#C2410C" />
+      <line x1="52.2" y1="561.68" x2="63.300000000000004" y2="578.7" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round" />
+      <line x1="61.08" y1="558.72" x2="72.91999999999999" y2="576.48" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round" />
+      <ellipse cx="80.32" cy="583.88" rx="14.8" ry="13.32" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5" />
+      <circle cx="78.84" cy="582.4" r="4.4399999999999995" fill="#22C55E" />
+      <rect x="50.72" y="582.4" width="17.759999999999998" height="13.32" rx="4" fill="#FBBF24" />
+      <rect x="52.2" y="583.88" width="14.8" height="5.92" rx="2" fill="#F59E0B" />
+      <circle cx="44.8" cy="573.52" r="5.180000000000001" fill="#EF4444" />
+      <circle cx="46.28" cy="564.64" r="4.4399999999999995" fill="#4ADE80" />
+    </g>
+    
+        <text x="114" y="554" font-size="12.5" font-weight="800" fill="#0F172A">Cơm Tấm Đùi Gà Rán Giòn</text>
+        <text x="114" y="570" font-size="10" fill="#64748B">Đùi gà tẩm bột giòn rụm sốt cay ngọt</text>
+        <text x="114" y="590" font-size="14" font-weight="800" fill="#EA580C">35.000đ</text>
+        <rect x="170" y="579" width="56" height="14" rx="4" fill="#DCFCE7" />
+        <text x="198" y="589" font-size="8.5" font-weight="800" fill="#15803D" text-anchor="middle">FREESHIP</text>
+        
+        <!-- Quick Add Button -->
+        <rect x="316" y="575" width="44" height="28" rx="8" fill="url(#primary_grad)" />
+        <text x="338" y="593" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">+</text>
+      </g>
+
+      <!-- Bottom Floating Filter Prompt -->
+      <g id="Floating_Sort">
+        <rect x="115" y="728" width="160" height="34" rx="17" fill="#0F172A" />
+        <text x="195" y="749" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">⚡ Sắp xếp: Gần nhất ▼</text>
+      </g>
+
+      
+    <g id="Bottom_Navigation">
+      <path d="M 0,772 L 390,772 L 390,808 A 36,36 0 0,1 354,844 L 36,844 A 36,36 0 0,1 0,808 Z" fill="#FFFFFF" />
+      <line x1="0" y1="772" x2="390" y2="772" stroke="#E2E8F0" stroke-width="1.5" />
+      
+        <g id="Nav_home">
+          
+            <rect x="28" y="778" width="40" height="28" rx="14" fill="#FFF7ED" />
+            <rect x="32" y="780" width="32" height="24" rx="12" fill="url(#primary_grad)" />
+            <text x="48" y="796" font-family="Inter, sans-serif" font-size="12" text-anchor="middle" fill="#FFFFFF">🏠</text>
+            <text x="48" y="820" font-family="Inter, sans-serif" font-size="10" font-weight="800" fill="#EA580C" text-anchor="middle">Trang chủ</text>
+            
+        </g>
+        
+        <g id="Nav_cart">
+          
+            <rect x="130" y="782" width="32" height="24" rx="8" fill="#F8FAFC" />
+            <text x="146" y="798" font-family="Inter, sans-serif" font-size="12" text-anchor="middle" fill="#64748B">🛒</text>
+            
+                <circle cx="158" cy="782" r="6.5" fill="#DC2626" />
+                <text x="158" y="785" font-family="Inter, sans-serif" font-size="9" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+                
+            <text x="146" y="820" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Giỏ hàng</text>
+            
+        </g>
+        
+        <g id="Nav_orders">
+          
+            <rect x="228" y="782" width="32" height="24" rx="8" fill="#F8FAFC" />
+            <text x="244" y="798" font-family="Inter, sans-serif" font-size="12" text-anchor="middle" fill="#64748B">📋</text>
+            
+            <text x="244" y="820" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Đơn hàng</text>
+            
+        </g>
+        
+        <g id="Nav_profile">
+          
+            <rect x="326" y="782" width="32" height="24" rx="8" fill="#F8FAFC" />
+            <text x="342" y="798" font-family="Inter, sans-serif" font-size="12" text-anchor="middle" fill="#64748B">👤</text>
+            
+            <text x="342" y="820" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Tài khoản</text>
+            
+        </g>
+        
+    </g>
+    
+      
+    <!-- Outer Phone Curved Border (Always on top of all layers) -->
+    <rect x="0" y="0" width="390" height="844" rx="36" fill="none" stroke="#0F172A" stroke-width="2.5" />
+    <!-- iPhone Home Indicator Pill -->
+    <rect x="135" y="832" width="120" height="4" rx="2" fill="#0F172A" />
+    
+    </g>
+    
+      </g>
+      <rect x="0" y="0" width="390" height="844" rx="36" fill="none" stroke="#0F172A" stroke-width="2.5" />
+    </g>
+</svg>
