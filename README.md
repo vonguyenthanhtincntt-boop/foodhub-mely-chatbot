@@ -76,7 +76,6 @@ Hệ thống được kiểm thử tự động bằng [`evaluate_chatbot.py`](.
 | **Kiểm soát không ảo giác (No Hallucination)** | 35 ca đơn lẻ | 34 / 35 | **97.1%** |
 | **Duy trì ngữ cảnh đa lượt (Multi-turn Context)** | 5 chuỗi hội thoại | 5 / 5 | **100.0%** |
 | **Thời gian phản hồi trung bình (Latency)** | 45 lượt truy vấn | 2.99s – 56.93s | **~13.82s** |
-| **Độ hài lòng giao diện người dùng (UX)** | 5 người thử nghiệm | — | **4.4 / 5.0 ★** |
 
 ---
 

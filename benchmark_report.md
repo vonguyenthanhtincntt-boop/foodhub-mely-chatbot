@@ -10,6 +10,5 @@
 | 2 | **Kiểm soát không ảo giác (No Hallucination)** | 35 | 34/35 | **97.1%** | Cơ chế Function Calling giúp bot bám sát dữ liệu thật, từ chối đúng các món/mã đơn không có. |
 | 3 | **Duy trì ngữ cảnh đa lượt (Multi-turn Context)** | 5 chuỗi | 5/5 | **100.0%** | Bộ nhớ SQLite trượt 30 tin nhắn giúp ghi nhớ đại từ thay thế qua từng lượt chat. |
 | 4 | **Thời gian phản hồi trung bình (Latency)** | 45 lượt | - | **~ 13.82s** | Tốc độ đáp ứng trung bình trên máy tính cá nhân (2.99s - 56.93s). |
-| 5 | **Độ hài lòng giao diện người dùng (UX)** | 5 người test | - | **4.4 / 5.0 ★** | Tiện ích Quick Chips, Markdown phân cấp rõ ràng và nút làm mới được đánh giá cao. |
 
 *(Bảng số liệu trên được sinh tự động bởi công cụ `evaluate_chatbot.py` trên hệ thống thực tế)*
